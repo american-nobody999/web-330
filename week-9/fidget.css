@@ -1,0 +1,184 @@
+/* Author: Leslie Brockman
+   Date Modified: 12-19-2026
+   Digital Fidget Arcade CSS Styles
+   This will need the mobile repsonse styles for the fidget arcade layout on the screen sizes and orientations.
+   I don't like the color pallet anymore, but we will keep it for now and revisit later.
+*/
+
+
+* {
+  box-sizing: border-box;
+}
+
+.fidget-page {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: repeating-linear-gradient(120deg, #15141c 0 4px, #191821 4px 8px);
+  color: #f6eefc;
+  font: 1rem/1.4 system-ui, sans-serif;
+  text-align: center;
+}
+
+.fidget-cabinet {
+  width: min(100%, 560px);
+  padding: clamp(14px, 4vw, 30px);
+  background: linear-gradient(120deg, #473d50, #201e2b 50%, #39313f);
+  border: 7px ridge #c18a4e;
+  border-radius: 32px 32px 16px 16px;
+  box-shadow: inset 0 0 18px #080610, 0 18px 36px #080610;
+}
+
+.fidget-cabinet h1 {
+  margin: 0 0 20px;
+  padding: 10px;
+  background: #17101f;
+  border: 3px double #e5b672;
+  border-radius: 16px;
+  color: #ffe0a0;
+  font-size: clamp(1.2rem, 5vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.fidget-cabinet h1 span {
+  display: block;
+  font-size: 1.35em;
+  letter-spacing: 0.18em;
+  color: #f3d7ff;
+  text-shadow: 0 0 6px #cf65ff, 0 0 18px #aa21ff;
+}
+
+.fidget-controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.fidget-cabinet button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: bold;
+}
+
+.fidget-cabinet button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+.fidget-controls button {
+  padding: 10px 4px;
+  color: #ffe2af;
+  background: linear-gradient(#50404b, #261b29);
+  border: 2px solid #ce9859;
+  border-radius: 9px;
+  box-shadow: 0 4px #815327;
+}
+
+.fidget-controls button[aria-pressed="true"] {
+  color: #95ffab;
+  border-color: #77ff95;
+  box-shadow: 0 0 10px #45fd8066;
+}
+
+.fidget-controls button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.fidget-screen {
+  padding: 18px 10px;
+  border: 2px solid #c277ff;
+  border-radius: 22px;
+  background: radial-gradient(#261437, #090913 75%);
+  box-shadow: inset 0 0 18px #8d23d844, 0 0 10px #ae39ff66;
+}
+
+.fidget-screen h2, .fidget-screen p {
+  margin: 0;
+}
+
+#activity {
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+}
+
+#status {
+  color: #82ff9e;
+  font: bold 0.95rem monospace;
+}
+
+.fidget-bubbles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.fidget-bubbles button {
+  width: min(12vw, 52px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid #e4adff;
+  background: radial-gradient(circle at 32% 25%, white, #c06aff 20%, #6328ae 65%, #da89ff);
+  box-shadow: 0 0 10px #b849ff88;
+}
+
+.fidget-bubbles button:disabled {
+  cursor: default;
+  background: #281c38;
+  box-shadow: inset 0 4px 8px black;
+  border-color: #654779;
+}
+
+.fidget-screen .fidget-gear {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #efbc72;
+  font: 9rem/1 serif;
+  text-shadow: 0 3px #86501e, 0 0 16px #e6a34866;
+  transition: transform 0.6s ease-out;
+}
+
+.fidget-toggle {
+  width: 140px;
+  padding: 14px;
+  border: 4px ridge #d8a361;
+  border-radius: 40px;
+  color: white;
+  background: #59268a;
+  text-align: right;
+}
+
+.fidget-toggle::before {
+  content: "";
+  float: left;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(#ffeab2, #ab6e31);
+}
+
+.fidget-toggle[aria-checked="true"] {
+  background: #81ff99;
+  color: #102318;
+  text-align: left;
+  box-shadow: 0 0 18px #64ff89aa;
+}
+
+.fidget-toggle[aria-checked="true"]::before {
+  float: right;
+}
+
+@media (max-width: 420px) {
+  .fidget-controls {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
