@@ -1,0 +1,57 @@
+<!-- 
+ Author: Leslie Brockman
+ Date Modified: 12-19-2026
+ Digital Fidget Arcade HTML Structure
+ Phase 3 Migration to project: 2 of 3 -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Fidget Arcade</title>
+  <link rel="stylesheet" href="./fidget.css">
+  <script src="./fidget.js" defer></script>
+</head>
+
+<body class="fidget-page">
+
+  <main class="fidget-cabinet">
+    <h1>Digital Fidget <span>Arcade</span>
+    </h1>
+    <div class="fidget-controls">
+      <button type="button" data-id="bubble" aria-pressed="false">Bubble Pop</button>
+      <button type="button" data-id="gear" aria-pressed="false">Gear Spinner</button>
+      <button type="button" data-id="toggle" aria-pressed="false">Toggle Switch</button>
+    </div>
+
+<!-- Fidget screen section for displaying the selected activity: ID checks good-->
+
+    <section class="fidget-screen" aria-labelledby="activity-name">
+      <h2 id="activity-name"></h2>
+      <p id="instructions"></p>
+      <div id="activity"></div>
+      <p id="status" role="status"></p>
+    </section>
+
+  </main>
+</body>
+</html>
+
+
+
+
+
+<!--
+
+Correct Header and footer need to be added with the toggle functionality
+ 
+these will be dependencies for the games in the center
+
+center is depncidency for the arcade games, quests and pending activities
+
+bilingual translations need to be implemented
+
+keep it simple stupid
+-->
